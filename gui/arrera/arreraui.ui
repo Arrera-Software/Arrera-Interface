@@ -370,7 +370,7 @@
      <item>
       <widget class="QStackedWidget" name="I2025">
        <property name="currentIndex">
-        <number>3</number>
+        <number>0</number>
        </property>
        <widget class="QWidget" name="main">
         <layout class="QHBoxLayout" name="horizontalLayout_4"/>

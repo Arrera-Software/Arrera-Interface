@@ -1,4 +1,4 @@
-# TODO — Arrera Interface 2027
+cp# TODO — Arrera Interface 2027
 
 Feuille de route globale pour transformer `Arrera-Interface` en centre de l'écosystème Arrera (Assistants + Arrera Hub + Arrera Markdown + futur Arrera Post-It), avec suppression complète des **Modes** et des **Lieux**.
 
@@ -78,8 +78,8 @@ Feuille de route globale pour transformer `Arrera-Interface` en centre de l'éco
   - Conserver la lecture du `config.ini` d'Arrera Hub pour les apps installées, tout en ajoutant des échanges temps réel via `CArreraBus` (état d'installation, mises à jour disponibles, lancement/installation à la demande).
   - Assurer une gestion propre du lancement d'apps sur Windows, Linux et macOS.
 - [ ] **Arrera Markdown (en coordination avec sa prochaine update)**
-  - Définir les actions exposées sur le bus (ex. ouvrir une note, créer/ajouter du contenu depuis un assistant ANN, lister les notes récentes).
-  - Intégrer les raccourcis et interactions correspondantes dans Arrera Interface.
+  - Définir les actions exposées sur le bus (ex. ouvrir une note ou le fichier `.amd` d'un projet assistant via `openfile`, créer/ajouter du contenu depuis un assistant ANN, lister les derniers documents ouverts).
+  - Intégrer les raccourcis, derniers documents ouverts et accès aux fichiers `.amd` des projets assistants dans Arrera Interface.
 - [ ] **Arrera Post-It (préparation pour futur dev)**
   - Prévoir les contrats d'API et l'intégration dynamique dans l'interface (détection si installé/connecté, sans erreur si absent pour la sortie 2027).
   - Définir les cas d'usage avec les assistants (créer, consulter, épingler ou supprimer un post-it).
