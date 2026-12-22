@@ -19,7 +19,7 @@ else()
     FetchContent_Declare(
             arrera_qt
             GIT_REPOSITORY https://github.com/Arrera-Librairy/Arrera_qt.git
-            GIT_TAG v1.0.1
+            GIT_TAG v1.1.1
     )
     FetchContent_MakeAvailable(arrera_qt)
 endif()
@@ -31,6 +31,7 @@ qt_standard_project_setup()
 qt_add_executable(arrera WIN32 MACOSX_BUNDLE
         main.cpp
         resource.qrc
+        gui/mainwindow/mainwindow.cpp gui/mainwindow/mainwindow.h gui/mainwindow/mainwindow.ui
         gui/arrera/arreraui.cpp gui/arrera/arreraui.h gui/arrera/arreraui.ui
         gui/setting/arrerasettingui.cpp gui/setting/arrerasettingui.h gui/setting/arrerasettingui.ui
         gui/update/windowsmaj.cpp gui/update/windowsmaj.h gui/update/windowsmaj.ui

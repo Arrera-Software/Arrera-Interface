@@ -1,4 +1,4 @@
-#include "gui/arrera/arreraui.h"
+#include "gui/mainwindow/mainwindow.h"
 
 #include <QApplication>
 #include <QIcon>
@@ -14,7 +14,7 @@ int main(int argc, char *argv[])
     QApplication a(argc, argv);
     QApplication::setStyle("fusion");
 
-    ArreraUI w;
+    MainWindow w;
 
     #ifdef Q_OS_LINUX
         w.setWindowIcon(QIcon(":/arrera/img/icon-linux-win.png"));
